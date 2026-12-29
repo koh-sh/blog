@@ -38,9 +38,7 @@ All tasks are managed via mise task runner (`mise.toml`).
 
 ## Tool Versions
 
-Managed via `mise.toml`:
-- Hugo Extended: 0.157.0
-- Node.js: 24.5.0
+Hugo and Node.js versions are managed in `mise.toml`; see that file for the current versions.
 
 The CI pipeline uses `jdx/mise-action` to install tools from `mise.toml`, so versions are always in sync.
 
