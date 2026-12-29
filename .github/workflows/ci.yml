@@ -24,8 +24,5 @@ jobs:
       - name: Run lint, type-check, and tests
         run: mise run ci
 
-      - name: Setup Dart Sass
-        uses: dw-labs-org/dart-sass-gha@d5c4c43545a79eaaa11cb4ec8363462702346184 # v1.0.1
-
       - name: Build Hugo site
         run: hugo --minify
