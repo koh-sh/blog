@@ -1,5 +1,5 @@
 [tools]
-hugo-extended = "0.164.0"
+hugo = "0.173.1"
 node = "24.5.0"
 
 [tasks.server]
